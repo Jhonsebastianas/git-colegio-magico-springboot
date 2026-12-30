@@ -32,7 +32,7 @@ public class HechizoDaoImpl implements HechizoDao {
         // RETO 2.1: Crea el Query de JPA (JPQL) de manera segura para evitar inyección de dependencias (SQL Injection).
         // Recuerda usar ":tipo" y luego el setParameter().
         // Reemplaza null por tu código.
-        String sql = "SELECT * FROM hechizos WHERE tipoMagia = :tipoMagia"; 
+        String sql = "SELECT * FROM hechizos WHERE tipoMagia = :tipo"; 
         Query query = entityManager.createNativeQuery(sql, HechizoEntity.class);
         query.setParameter("tipoMagia", tipoMagia);// EJEMPLO CORRECTO: entityManager.createQuery("SELECT h FROM HechizoEntity h WHERE h.tipoMagia = :tipo");
         // query.setParameter(...);
