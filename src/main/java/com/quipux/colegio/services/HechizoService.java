@@ -28,8 +28,8 @@ public class HechizoService {
         // Si todo sale bien, devuelve un Response con Status.CREATED (201) y la entidad.
         // Escribe tu código aquí:
         try {
-            hechizoManager.registrarHechizo(hechizo);    
-            return Response.status(Response.Status.CREATED).entity("hechizo creado con éxito").build();
+            HechizoEntity he =  hechizoManager.registrarHechizo(hechizo);    
+            return Response.status(Response.Status.CREATED).entity(he).build();
         } catch (Exception e) {
             
             return Response.status(Response.Status.BAD_REQUEST).entity(e.getMessage()).build();
