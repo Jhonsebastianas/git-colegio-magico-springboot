@@ -9,7 +9,7 @@ import org.springframework.stereotype.Repository;
 import java.util.List;
 
 // RETO 2: Asegúrate de que esta clase sea reconocida como un repositorio en Spring (anotación de clase)
-
+@Repository
 public class HechizoDaoImpl implements HechizoDao {
 
     @PersistenceContext

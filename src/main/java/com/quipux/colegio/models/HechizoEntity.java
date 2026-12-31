@@ -1,4 +1,7 @@
 package com.quipux.colegio.models;
+import jakarta.persistence.*;
+git add .
+
 
 // RETO 1: Agrega las anotaciones necesarias para que esta clase sea una Entidad de Base de Datos.
 // PISTAS: 
@@ -6,11 +9,15 @@ package com.quipux.colegio.models;
 // 2. Necesitas mapearla a una tabla llamada "hechizos" con @T...
 // 3. El atributo 'id' debe ser la llave primaria (@I...) y autogenerada (@G...)
 // 4. El atributo 'nombre' debe mapearse a una columna (@C...) y no debe permitir nulos (nullable = false).
-
+@Entity
+@Table(name = "hechizos")
 public class HechizoEntity {
     
+    @Id
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
     
+    @Column(name = "nombre", nullable = false)
     private String nombre;
     private String tipoMagia; // Ejemplo: Fuego, Agua, Oscura
     private Integer nivelPoder;
