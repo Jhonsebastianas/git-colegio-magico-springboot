@@ -1,6 +1,5 @@
 package com.quipux.colegio.models;
 import jakarta.persistence.*;
-git add .
 
 
 // RETO 1: Agrega las anotaciones necesarias para que esta clase sea una Entidad de Base de Datos.
